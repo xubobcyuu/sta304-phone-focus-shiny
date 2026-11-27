@@ -1,0 +1,112 @@
+ok - filter all -> n = 52 
+ok - plot draws for all 
+ok - filter 1-2 courses -> n = 19 
+ok - plot draws for 1-2 courses 
+ok - filter 3-4 courses -> n = 16 
+ok - plot draws for 3-4 courses 
+ok - filter 5+ courses -> n = 15 
+ok - plot draws for 5+ courses 
+ok - summary text changes with filter 
+ok - summary for All mentions 47 answers 
+ok - variable switch draws: interruptions_per_hour 
+ok - variable switch draws: study_hours_per_week 
+ok - variable switch draws: term_gpa 
+ok - variable switch draws: course_load 
+ok - variable switch draws: alert_blocking_frequency 
+ok - variable switch draws: response_frequency 
+ok - variable switch draws: concentration_loss_frequency 
+ok - zoomed range 0-60 draws 
+ok - from > to gives a message 
+ok - negative hours rejected 
+ok - bar width 0 rejected 
+ok - range with no answers gives a message 
+ok - y max below tallest bar rejected 
+ok - valid y max draws 
+ok - percent y max > 100 rejected 
+ok - percent axis draws 
+ok - GPA above 4 rejected 
+ok - ordinal category range draws 
+ok - empty data -> 'No data for the current filter.' 
+ok - empty data summary 
+ok - histogram counts sum to 47 
+ok - bar chart counts sum to 51 
+ok - percents sum to 100 
+
+All 33 Graph 1 checks passed.
+Warning messages:
+1: package 'shiny' was built under R version 4.6.2 
+2: package 'ggplot2' was built under R version 4.6.2 
+PASS 01: Verified dataset: 52 respondents, 51 complete pairs, 1 missing pair
+PASS 02: Rank correlation matches the EDA result
+PASS 03: Bubble counts sum to complete pairs, with 19 occupied combinations
+PASS 04: Sometimes/Sometimes combination contains 8 respondents
+PASS 05: Preparation leaves the source data unchanged
+PASS 06: Filtered counts agree with raw data: winter_2026
+PASS 07: Filtered plot builds: winter_2026
+PASS 08: Filtered counts agree with raw data: summer_2026
+PASS 09: Filtered plot builds: summer_2026
+PASS 10: Filtered counts agree with raw data: fall_2025
+PASS 11: Filtered plot builds: fall_2025
+PASS 12: Filtered counts agree with raw data: earlier_than_fall_2025
+PASS 13: Filtered plot builds: earlier_than_fall_2025
+PASS 14: Empty selection is handled without a data-processing error
+PASS 15: Empty selection receives an accurate explanation
+PASS 16: All-missing answers produce zero pairs, not artificial zero scores
+PASS 17: One respondent produces a small-sample state with no correlation
+PASS 18: Constant answers do not generate a misleading correlation
+PASS 19: Out-of-range answer codes are rejected
+PASS 20: Non-integer ordinal codes are rejected
+PASS 21: Uncleaned text labels produce an explicit coding message
+PASS 22: Missing columns produce an explicit integration message
+PASS 23: Numeric factor levels retain their actual codes
+PASS 24: No-completed-term responses follow the codebook exclusion
+PASS 25: Extra administrative columns are ignored
+PASS 26: Preview dataset contains no student ID column
+PASS 27: All three palette choices produce different graph colours
+PASS 28: Changing colours preserves all answer combinations
+PASS 29: Count-label toggle controls the text layer
+PASS 30: Reactive module starts with all complete pairs
+PASS 31: Changing the live palette input updates the plot
+PASS 32: Parent filter updates plot counts and interpretation together
+PASS 33: Empty reactive filter updates the explanation
+PASS 34: Empty reactive filter shows a Shiny validation message instead of crashing
+PASS 35: Plot recovers after clearing an empty filter
+
+All 35 checks passed.
+PASS APP1: Shared filter, both plots and all tabs exist
+PASS APP2: About explains sampling, missingness and privacy
+PASS APP3: all shared selection
+PASS APP4: all Graph 1 valid n
+PASS APP5: all Graph 2 complete n
+PASS APP6: all both graphs render
+PASS APP7: 1-2 courses shared selection
+PASS APP8: 1-2 courses Graph 1 valid n
+PASS APP9: 1-2 courses Graph 2 complete n
+PASS APP10: 1-2 courses both graphs render
+PASS APP11: 3-4 courses shared selection
+PASS APP12: 3-4 courses Graph 1 valid n
+PASS APP13: 3-4 courses Graph 2 complete n
+PASS APP14: 3-4 courses both graphs render
+PASS APP15: 5+ courses shared selection
+PASS APP16: 5+ courses Graph 1 valid n
+PASS APP17: 5+ courses Graph 2 complete n
+PASS APP18: 5+ courses both graphs render
+PASS APP19: Graph 1 palette ocean
+PASS APP20: Graph 1 rendered fill ocean
+PASS APP21: Graph 1 palette purple
+PASS APP22: Graph 1 rendered fill purple
+PASS APP23: Graph 1 palette orange
+PASS APP24: Graph 1 rendered fill orange
+PASS APP25: Graph 2 palette viridis
+PASS APP26: Graph 2 palette ocean
+PASS APP27: Graph 2 palette forest
+PASS APP28: Full app variable interruptions_per_hour
+PASS APP29: Full app variable study_hours_per_week
+PASS APP30: Full app variable term_gpa
+PASS APP31: Full app variable course_load
+PASS APP32: Full app variable alert_blocking_frequency
+PASS APP33: Full app variable response_frequency
+PASS APP34: Full app variable concentration_loss_frequency
+PASS APP35: All seven variables receive distinct explanations
+PASS APP36: Published CSV excludes identifiers
+All 36 full-app checks passed.
