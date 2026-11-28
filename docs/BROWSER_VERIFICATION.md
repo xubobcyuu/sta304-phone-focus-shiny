@@ -1,7 +1,20 @@
-# Local browser verification
+# Local and hosted browser verification
 
-Verified on 28 November 2026 using the combined `app.R` at a local Shiny URL.
-This record is not evidence that the public hosted site has been deployed.
+Verified on 28 November 2026 using the combined `app.R` locally and on Posit Connect Cloud.
+
+**Public website:** https://01a21f77-718f-3d54-2752-adce2203e5c0.share.connect.posit.cloud/
+
+## Hosted verification
+
+- Cloud build and startup succeeded from source commit `08cc7b797c6291927ad31252602e23715a78d851` on 28 November 2026.
+- A separately launched 360 private/incognito browser loaded the public website without signing in. Its live course-load filter changed 52 respondents to 15; Graph 2 rendered the 15 complete pairs and correlation 0.434. This verifies an interactive server connection, not only the static page shell.
+- The public app's four course-load selections were checked across the admin preview, standalone public tab and separate private browser: sample sizes 52, 19, 16 and 15.
+- Graph 1's GPA selection updated the data, labels and explanation. Percentages, Purple colour, a horizontal lower limit of 1 and a vertical maximum of 100 rendered correctly.
+- Graph 2 showed 19 complete pairs and correlation 0.389 for 1-2 courses, then 16 pairs and 0.361 for 3-4 courses. Forest colours and hiding count labels worked.
+- The public About tab included voluntary sampling, missing answers, limitations, privacy and the non-causal interpretation.
+- The 18 uploaded release files were compared by Git blob SHA with the locally tested files; all matched before deployment.
+
+## Local verification
 
 | Flow | Observed result |
 | --- | --- |
@@ -21,13 +34,12 @@ An additional browser check confirmed that setting the vertical maximum below th
 
 - Runtime source/data files have checksums in `manifest.json`.
 - All 42 R dependencies include their installed package name and version, with CRAN sources.
-- Local tests ran under R 4.6.1. The manifest targets R 4.6.0, a documented Connect Cloud runtime; successful hosted installation and operation still need verification.
+- Local tests ran under R 4.6.1. The manifest targets R 4.6.0; the hosted build and subsequent interactive operation succeeded.
 - The release data contain 52 rows and eight columns. Direct respondent identifiers have been removed; the original substantive values have been preserved.
 
-## Remaining acceptance checks
+## Submission and remaining clarification
 
 1. Publication of this specific release's code and respondent-level data was approved on 28 November 2026; the public source repository is `xubobcyuu/sta304-phone-focus-shiny`.
-2. Complete Posit sign-in and publish the application.
-3. Verify the actual public URL without a signed-in Posit session.
-4. Add that verified URL to README and complete the course's submission step.
-5. Obtain TA clarification on whether course-load grouping satisfies the demographic-filter criterion.
+2. Posit sign-in, GitHub repository connection, cloud deployment and anonymous interactive verification are complete.
+3. The verified public URL is recorded in README. The group confirmed that README is the submission entry and no separate course-platform step is required.
+4. TA clarification is still needed on whether course-load grouping satisfies the demographic-filter criterion (0.75 marks). No demographic answers have been invented and no marks are guaranteed.

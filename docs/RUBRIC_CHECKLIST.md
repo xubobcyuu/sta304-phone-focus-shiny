@@ -4,8 +4,8 @@ Based on STA304 Shiny Website Instructions, due 27 November 2026. This checklist
 
 | Criterion | Marks | Evidence / status |
 | --- | ---: | --- |
-| Posit Connect Cloud public app loads and runs | 0.50 | Pending actual deployment and anonymous-access verification |
-| Correct URL submission and repository source | 0.25 | Release prepared; final URL and course submission confirmation pending |
+| Posit Connect Cloud public app loads and runs | 0.50 | Published successfully on 28 November 2026; loading, filtering and live plot rendering verified in a separate private/incognito browser without login |
+| Correct URL submission and repository source | 0.25 | Public URL is prominently recorded in README and final source is committed in this repository; the group confirmed README is the required submission entry |
 | Group's own cleaned survey data | 0.25 | Original 52 responses preserved; respondent IDs removed from release |
 | Two reactive plots; at least one switches what is plotted | 1.00 | Two modules share the filter; Graph 1 switches among seven variables |
 | Adjustable scales/axis limits | 0.75 | Graph 1 horizontal range, category range, vertical maximum and count/percent controls |
@@ -25,5 +25,5 @@ Our original survey collected course load but did not collect age, gender or yea
 
 - Automated test log: `docs/test_results.txt`.
 - Package/runtime information: `docs/sessionInfo.txt`.
-- Local browser controls verified before publication; hosted verification remains a separate step.
+- Local and public hosted browser controls verified, including anonymous access.
 - Detailed browser evidence: `docs/BROWSER_VERIFICATION.md`.
