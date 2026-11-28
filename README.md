@@ -2,7 +2,11 @@
 
 Interactive R Shiny website for the STA304 group survey about phone interruptions and independent study.
 
-**Deployment status:** prepared for Posit Connect Cloud; the public URL must be added here after deployment is verified.
+## Live website - final submission
+
+**Open the interactive website:** [Phones, Focus & Study on Posit Connect Cloud](https://01a21f77-718f-3d54-2752-adce2203e5c0.share.connect.posit.cloud/)
+
+Published and verified on 28 November 2026. The website loads and responds to controls in a separate private/incognito browser without signing in. This repository contains the final deployed source, cleaned release data and verification records.
 
 ## Explore
 
@@ -42,13 +46,13 @@ source("tests/check_full_app.R")
 
 The test suite covers data preparation, shared filtering, variable and palette changes, axes, interpretation, missing values, empty groups and the combined app. Recorded results are in `docs/test_results.txt`.
 
-Local browser observations and remaining hosted checks are recorded in `docs/BROWSER_VERIFICATION.md`.
+All 104 automated checks passed. Local and hosted browser observations, including the anonymous-access check, are recorded in `docs/BROWSER_VERIFICATION.md`.
 
 ## Deployment
 
-Publish on **Posit Connect Cloud**, select this repository and branch, choose **Shiny** and **app.R**, and use the included `manifest.json`. See `docs/DEPLOYMENT.md` and `docs/RUBRIC_CHECKLIST.md`.
+The app is deployed on **Posit Connect Cloud** from this repository's `main` branch, using **Shiny**, **app.R** and the included `manifest.json`. See `docs/DEPLOYMENT.md` and `docs/RUBRIC_CHECKLIST.md`.
 
-After deployment, check every main control using the public URL without a signed-in Posit session, replace the deployment status above with that URL, and follow the course's actual submission instructions. A GitHub commit alone is not final course submission.
+The group confirmed that this checkpoint is submitted through the public URL in GitHub README; no separate course-platform submission is required. The live link and source above are the final website deliverable. After any later code change, recheck both graphs and the public URL.
 
 ## Group contributions
 
